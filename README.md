@@ -1,1 +1,1 @@
-(mirror of [fltr.us](https://fltr.us))
+mirror of [fltr.us](https://fltr.us)
