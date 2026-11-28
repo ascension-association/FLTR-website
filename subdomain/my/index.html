@@ -37,7 +37,7 @@ body {
   font: 17px/1.55 "Nunito", ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   padding: max(24px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) max(40px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
 }
-main { max-width: 640px; margin: 0 auto; display: grid; gap: 16px; }
+main { max-width: 640px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; overflow-wrap: break-word; }
 .hero { text-align: center; display: grid; justify-items: center; gap: 12px; padding: 8px 0 4px; }
 .logo { width: 132px; height: 132px; border-radius: 50%; background: var(--backdrop); display: grid; place-items: center; }
 .logo img { width: 96px; height: auto; display: block; }
@@ -54,14 +54,14 @@ h1 { margin: 0; font-size: clamp(26px, 6vw, 34px); line-height: 1.15; font-weigh
 .card p + p { margin-top: 8px; }
 .muted { color: var(--text2); }
 ol { margin: 12px 0 0; padding: 0; list-style: none; counter-reset: step; display: grid; gap: 12px; }
-ol li { counter-increment: step; display: grid; grid-template-columns: 28px 1fr; gap: 12px; align-items: start; }
+ol li { counter-increment: step; display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 12px; align-items: start; }
 ol li::before {
   content: counter(step); width: 28px; height: 28px; border-radius: 50%; background: var(--raised); color: var(--text);
   display: grid; place-items: center; font-weight: 800; font-size: 14px; margin-top: 1px;
 }
 ol b { display: block; font-weight: 800; }
 ol span { color: var(--text2); }
-.path { font-weight: 700; color: var(--text); white-space: nowrap; }
+.path { font-weight: 700; color: var(--text); }
 .again {
   display: block; text-align: center; text-decoration: none; font-weight: 800;
   background: var(--primary); color: var(--on-primary); border-radius: 10px; padding: 14px 16px; margin-top: 16px;
